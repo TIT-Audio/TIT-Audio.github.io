@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tit-audio.github.io/sitemap.xml
